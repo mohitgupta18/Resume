@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mohit Gupta — Resume</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#7dd3fc;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.45;margin:0;background:linear-gradient(180deg,#081129 0%, #071021 100%);color:#e6eef8;padding:36px}
+    .container{max-width:900px;margin:0 auto}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:28px;box-shadow:0 6px 30px rgba(2,6,23,0.7);backdrop-filter: blur(6px);}
+    header{display:flex;align-items:center;gap:18px}
+    .avatar{width:84px;height:84px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#04263b;font-size:26px}
+    h1{margin:0;font-size:22px;letter-spacing:0.4px}
+    .sub{color:var(--muted);font-size:13px;margin-top:6px}
+    .contact{margin-left:auto;text-align:right}
+    .contact a{color:var(--accent);text-decoration:none;display:block;font-weight:600}
+    .section{margin-top:20px}
+    .section h2{font-size:14px;margin:0 0 10px 0;color:#cfeefd}
+    .grid{display:grid;grid-template-columns: repeat(2,1fr);gap:16px}
+
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);color:var(--muted);font-size:13px;margin-right:8px;margin-bottom:8px}
+    .skills{display:flex;flex-wrap:wrap}
+    ul{margin:0;padding-left:18px}
+    .projects li{margin-bottom:10px}
+    .meta{color:var(--muted);font-size:13px}
+    .cta{margin-top:16px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#04263b;font-weight:700;text-decoration:none}
+    footer{margin-top:22px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:720px){.grid{grid-template-columns:1fr}.contact{text-align:left;margin-left:0;margin-top:10px}}
+    /* Print-friendly */
+    @media print{body{padding:0;background:white;color:black} .card{box-shadow:none;background:transparent} .avatar{background:#000;color:#fff}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="avatar">MG</div>
+        <div>
+          <h1>Mohit Gupta</h1>
+          <div class="sub">MCA (pursuing) • Java | AWS | DevOps • Firozabad, Uttar Pradesh</div>
+          <div class="meta" style="margin-top:8px">NIMCET Qualified — All India Rank 412 • Admitted to NIT Raipur</div>
+        </div>
+        <div class="contact">
+          <a href="tel:+919627446444">+91 9627446444</a>
+          <a href="mailto:mg3089024@gmail.com">mg3089024@gmail.com</a>
+          <a href="#" title="LinkedIn">LinkedIn</a>
+          <a href="#" title="GitHub">GitHub</a>
+        </div>
+      </header>
+
+      <div class="section">
+        <h2>Career Objective</h2>
+        <p class="meta">Enthusiastic and results-driven MCA graduate with a strong foundation in Java programming, cloud computing (AWS), and DevOps tools like Docker and Jenkins. Seeking an entry-level role in software development or cloud/DevOps engineering to apply academic knowledge and hands-on project experience in a real-world environment.</p>
+      </div>
+
+      <div class="section grid">
+        <div>
+          <h2>Education</h2>
+          <ul class="meta">
+            <li><strong>Manipal University Jaipur</strong> — MCA (CGPA: 9.3) | 2024–2026 (pursuing)</li>
+            <li><strong>BTS College, Uttar Pradesh</strong> — B.Sc (Approx. 60%) | 2020–2023</li>
+            <li><strong>Braj Raj Singh College, U.P</strong> — Intermediate (12th) 79.33% | 2019–2020</li>
+            <li><strong>High School (10th)</strong> — 83.66% | 2017–2018</li>
+          </ul>
+
+          <h2 style="margin-top:14px">Certifications</h2>
+          <div class="meta">
+            • Java Programming — Cetpa Infotech<br>
+            • SQL — Cetpa Infotech<br>
+            • AWS Cloud Computing — Cetpa Infotech
+          </div>
+
+          <h2 style="margin-top:14px">Achievements</h2>
+          <div class="meta">Successfully delivered multiple academic and cloud-based projects with real-world deployment practices.</div>
+        </div>
+
+        <div>
+          <h2>Technical Skills</h2>
+          <div class="skills">
+            <span class="pill">Java</span>
+            <span class="pill">SQL</span>
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+            <span class="pill">AWS (EC2, RDS, Load Balancer)</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Jenkins</span>
+            <span class="pill">Kubernetes</span>
+            <span class="pill">Spring Boot</span>
+            <span class="pill">GenAI (basics)</span>
+          </div>
+
+          <h2 style="margin-top:14px">Strengths</h2>
+          <div class="meta">Strong understanding of OOP & SDLC • Fast learner with proactive mindset</div>
+
+          <div class="cta">
+            <a class="btn" href="/" onclick="window.print();return false;">Download / Print PDF</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Projects</h2>
+        <ul class="projects meta">
+          <li><strong>Calculator Application</strong> — GUI-based calculator built using Java OOP concepts.</li>
+          <li><strong>Tic-Tac-Toe Game</strong> — Two-player Java game focusing on arrays and input handling.</li>
+          <li><strong>Site Traffic Controller using AWS</strong> — Implemented load balancing across EC2 instances to distribute web traffic.</li>
+          <li><strong>Cloud Database Infrastructure</strong> — Designed and configured a scalable RDS-based relational database.</li>
+          <li><strong>Website Deployment with CI/CD</strong> — Automated build & deployment using Jenkins pipelines and Docker containers.</li>
+        </ul>
+      </div>
+
+      <footer>Made with • Java & Cloud skills • Firozabad — Contact: mg3089024@gmail.com</footer>
+    </div>
+  </div>
+</body>
+</html>
